@@ -19,6 +19,7 @@ public class Soldier {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     private String name;
-    private String rank;
+    @Column(name = "rank_name")
+    private String rankName;
     private String unit;
 }

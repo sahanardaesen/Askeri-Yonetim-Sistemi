@@ -29,7 +29,7 @@ public class SoldierServiceImpl implements SoldierService {
         Soldier soldier = soldierRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Soldier not found with id: " + id));
         soldier.setName(soldierDTO.getName());
-        soldier.setRank(soldierDTO.getRank());
+        soldier.setRankName(soldierDTO.getRankName());
         soldier.setUnit(soldierDTO.getUnit());
         return soldierMapper.toDTO(soldierRepository.save(soldier));
     }
